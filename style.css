@@ -6,3 +6,4 @@ h1{font-size:2rem;margin:0 0 4px}h1 span{color:var(--acc)}h2{margin-top:28px}
 a{color:var(--acc)}.muted{color:var(--muted);font-size:.95rem}
 nav a{margin-right:16px}footer{margin-top:32px;color:var(--muted);font-size:.9rem}
 ul{padding-left:20px}
+h1 .logo{height:1.1em;vertical-align:-.2em;margin-right:10px}
